@@ -1,0 +1,22 @@
+# StockAlert verification run — 2026-12-12T15:27:20Z
+## Unit tests
+ ✓ tests/forecast.test.ts > Simple Exponential Smoothing > predicts before observing, without leakage 2ms
+ ✓ tests/forecast.test.ts > Simple Exponential Smoothing > uses lead time, safety stock and review period for planning 1ms
+ ✓ tests/forecast.test.ts > Simple Exponential Smoothing > handles zero demand without division by zero or invented MAPE 0ms
+ ✓ tests/forecast.test.ts > Simple Exponential Smoothing > uses minimum thresholds until seven complete days are available 0ms
+ ✓ tests/forecast.test.ts > Simple Exponential Smoothing > never labels empty inventory as healthy 0ms
+ ✓ tests/forecast.test.ts > Simple Exponential Smoothing > rejects invalid smoothing and demand 1ms
+ ✓ tests/forecast.test.ts > Simple Exponential Smoothing > fills missing complete days with zeros and excludes registration and current day 1ms
+ ✓ tests/forecast.test.ts > Simple Exponential Smoothing > caps the history to 90 days 1ms
+ ✓ tests/forecast.test.ts > hashes passwords with independent salts and verifies them 169ms
+ Test Files  1 passed (1)
+      Tests  9 passed (9)
+## Typecheck
+tsc --noEmit: 0 errors
+## Integration
+Integration checks passed: authentication, CSRF, validation, concurrent withdrawals, retry idempotency, role permissions, session revocation, reports, feedback, archive rules.
+## Deployment
+Deployment checks passed: initial population, concurrent repeat deployments, preserved credentials/settings/stock, no reseed after deletion, preview isolation, missing configuration, migration checksums, and admin-only mode.
+## Browser (end-to-end)
+  ✓  1 tests/browser.spec.ts:17:1 › inventory workflows render and persist, including mobile navigation (5.0s)
+  1 passed (5.7s)

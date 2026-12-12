@@ -1,0 +1,7 @@
+node_modules/
+.next/
+.env
+.env.local
+.pgdata/
+tsconfig.tsbuildinfo
+playwright-report/

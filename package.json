@@ -16,6 +16,7 @@
     "format": "prettier --write src scripts tests *.ts *.json README.md",
     "format:check": "prettier --check src scripts tests *.ts *.json README.md",
     "vercel-build": "next build && node scripts/deploy-db.mjs",
+    "evaluate": "node --env-file=.env --import tsx scripts/evaluate.ts",
     "test:deployment": "node --env-file=.env --import tsx tests/deployment.ts"
   },
   "dependencies": {

@@ -1,0 +1,583 @@
+{
+  "generatedAt": "2026-12-12T15:27:03.307Z",
+  "environment": {
+    "node": "v22.23.5",
+    "platform": "Linux 6.18.44-fc-v1607",
+    "cpus": 4,
+    "cpuModel": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "memoryGb": 15.71
+  },
+  "settings": {
+    "organization": "Lagos Central Store",
+    "alpha": 0.3,
+    "review_days": 14,
+    "service_z": 1.65
+  },
+  "dataset": {
+    "products": 12,
+    "note": "Seeded sample data: 60 days of synthetic daily stock-outs per product (labelled 'Sample sale')."
+  },
+  "accuracy": [
+    {
+      "method": "Naive (previous day)",
+      "mae": 1.9,
+      "rmse": 2.19,
+      "mape": 28.59,
+      "daysScored": 53
+    },
+    {
+      "method": "Moving average (7 days)",
+      "mae": 1.39,
+      "rmse": 1.67,
+      "mape": 22.17,
+      "daysScored": 53
+    },
+    {
+      "method": "SES α=0.1",
+      "mae": 1.41,
+      "rmse": 1.68,
+      "mape": 22.63,
+      "daysScored": 53
+    },
+    {
+      "method": "SES α=0.3 (deployed)",
+      "mae": 1.5,
+      "rmse": 1.74,
+      "mape": 23.48,
+      "daysScored": 53
+    },
+    {
+      "method": "SES α=0.5",
+      "mae": 1.62,
+      "rmse": 1.85,
+      "mape": 25.18,
+      "daysScored": 53
+    }
+  ],
+  "perProduct": [
+    {
+      "sku": "OF-001",
+      "name": "A4 copy paper 80gsm",
+      "unit": "reams",
+      "observations": 60,
+      "meanDemand": 4.95,
+      "dailyForecast": 4.7888,
+      "safetyStock": 5,
+      "reorderPoint": 29,
+      "minStock": 20,
+      "target": 96,
+      "onHand": 140,
+      "recommended": 0,
+      "daysOfCover": 29.2,
+      "status": "healthy",
+      "mae": 1.13,
+      "rmse": 1.31,
+      "mape": 25.14
+    },
+    {
+      "sku": "OF-002",
+      "name": "Ballpoint pen box",
+      "unit": "boxes",
+      "observations": 60,
+      "meanDemand": 2.97,
+      "dailyForecast": 2.5164,
+      "safetyStock": 3,
+      "reorderPoint": 14,
+      "minStock": 10,
+      "target": 49,
+      "onHand": 65,
+      "recommended": 0,
+      "daysOfCover": 25.8,
+      "status": "healthy",
+      "mae": 0.62,
+      "rmse": 0.76,
+      "mape": 22.99
+    },
+    {
+      "sku": "GR-005",
+      "name": "Bottled water 75cl (pack)",
+      "unit": "packs",
+      "observations": 60,
+      "meanDemand": 16.88,
+      "dailyForecast": 16.519,
+      "safetyStock": 11,
+      "reorderPoint": 61,
+      "minStock": 40,
+      "target": 292,
+      "onHand": 210,
+      "recommended": 82,
+      "daysOfCover": 12.7,
+      "status": "healthy",
+      "mae": 3.51,
+      "rmse": 4.07,
+      "mape": 22.47
+    },
+    {
+      "sku": "GR-003",
+      "name": "Golden Penny pasta 500g",
+      "unit": "packs",
+      "observations": 60,
+      "meanDemand": 14,
+      "dailyForecast": 14.0054,
+      "safetyStock": 12,
+      "reorderPoint": 83,
+      "minStock": 50,
+      "target": 279,
+      "onHand": 320,
+      "recommended": 0,
+      "daysOfCover": 22.8,
+      "status": "healthy",
+      "mae": 3.04,
+      "rmse": 3.57,
+      "mape": 23.99
+    },
+    {
+      "sku": "HC-003",
+      "name": "Kitchen tissue rolls",
+      "unit": "packs",
+      "observations": 60,
+      "meanDemand": 4.02,
+      "dailyForecast": 3.6582,
+      "safetyStock": 4,
+      "reorderPoint": 23,
+      "minStock": 15,
+      "target": 74,
+      "onHand": 48,
+      "recommended": 26,
+      "daysOfCover": 13.1,
+      "status": "healthy",
+      "mae": 0.88,
+      "rmse": 1.05,
+      "mape": 24.15
+    },
+    {
+      "sku": "EL-002",
+      "name": "LED bulb 12W",
+      "unit": "pieces",
+      "observations": 60,
+      "meanDemand": 5.98,
+      "dailyForecast": 5.8396,
+      "safetyStock": 6,
+      "reorderPoint": 47,
+      "minStock": 20,
+      "target": 129,
+      "onHand": 76,
+      "recommended": 53,
+      "daysOfCover": 13,
+      "status": "healthy",
+      "mae": 1.32,
+      "rmse": 1.53,
+      "mape": 24.49
+    },
+    {
+      "sku": "HC-002",
+      "name": "Laundry detergent 1kg",
+      "unit": "packs",
+      "observations": 60,
+      "meanDemand": 7.97,
+      "dailyForecast": 7.2016,
+      "safetyStock": 8,
+      "reorderPoint": 52,
+      "minStock": 25,
+      "target": 153,
+      "onHand": 92,
+      "recommended": 61,
+      "daysOfCover": 12.8,
+      "status": "healthy",
+      "mae": 1.7,
+      "rmse": 1.99,
+      "mape": 23.77
+    },
+    {
+      "sku": "HC-001",
+      "name": "Liquid handwash 500ml",
+      "unit": "bottles",
+      "observations": 60,
+      "meanDemand": 3.93,
+      "dailyForecast": 3.3848,
+      "safetyStock": 4,
+      "reorderPoint": 28,
+      "minStock": 15,
+      "target": 76,
+      "onHand": 0,
+      "recommended": 76,
+      "daysOfCover": 0,
+      "status": "out_of_stock",
+      "mae": 0.81,
+      "rmse": 0.97,
+      "mape": 22.6
+    },
+    {
+      "sku": "GR-004",
+      "name": "Peak milk powder 400g",
+      "unit": "tins",
+      "observations": 60,
+      "meanDemand": 5.97,
+      "dailyForecast": 6.1139,
+      "safetyStock": 6,
+      "reorderPoint": 49,
+      "minStock": 20,
+      "target": 135,
+      "onHand": 18,
+      "recommended": 117,
+      "daysOfCover": 2.9,
+      "status": "low_stock",
+      "mae": 1.28,
+      "rmse": 1.47,
+      "mape": 23.49
+    },
+    {
+      "sku": "GR-001",
+      "name": "Premium long grain rice 50kg",
+      "unit": "bags",
+      "observations": 60,
+      "meanDemand": 7.98,
+      "dailyForecast": 7.0666,
+      "safetyStock": 8,
+      "reorderPoint": 58,
+      "minStock": 20,
+      "target": 157,
+      "onHand": 32,
+      "recommended": 125,
+      "daysOfCover": 4.5,
+      "status": "low_stock",
+      "mae": 1.69,
+      "rmse": 1.92,
+      "mape": 22.85
+    },
+    {
+      "sku": "GR-002",
+      "name": "Sunflower oil 5L",
+      "unit": "bottles",
+      "observations": 60,
+      "meanDemand": 7.05,
+      "dailyForecast": 6.6362,
+      "safetyStock": 7,
+      "reorderPoint": 41,
+      "minStock": 24,
+      "target": 134,
+      "onHand": 84,
+      "recommended": 50,
+      "daysOfCover": 12.7,
+      "status": "healthy",
+      "mae": 1.55,
+      "rmse": 1.81,
+      "mape": 24.53
+    },
+    {
+      "sku": "EL-001",
+      "name": "USB-C charging cable",
+      "unit": "pieces",
+      "observations": 60,
+      "meanDemand": 3.03,
+      "dailyForecast": 2.9196,
+      "safetyStock": 4,
+      "reorderPoint": 34,
+      "minStock": 15,
+      "target": 75,
+      "onHand": 180,
+      "recommended": 0,
+      "daysOfCover": 61.7,
+      "status": "overstock",
+      "mae": 0.67,
+      "rmse": 0.8,
+      "mape": 24.88
+    }
+  ],
+  "algorithm": [
+    {
+      "products": 1,
+      "totalMs": 0.06,
+      "perProductMicroseconds": 64.6
+    },
+    {
+      "products": 100,
+      "totalMs": 3.23,
+      "perProductMicroseconds": 32.29
+    },
+    {
+      "products": 1000,
+      "totalMs": 16.73,
+      "perProductMicroseconds": 16.73
+    },
+    {
+      "products": 10000,
+      "totalMs": 31.11,
+      "perProductMicroseconds": 3.11
+    }
+  ],
+  "responseTimes": {
+    "Sign in (POST /api/auth/login)": {
+      "n": 20,
+      "mean": 51.09,
+      "median": 51.27,
+      "p95": 66.44,
+      "min": 44.99,
+      "max": 66.44
+    },
+    "Workspace snapshot with all forecasts (GET /api/workspace)": {
+      "n": 50,
+      "mean": 14.1,
+      "median": 13.58,
+      "p95": 20.49,
+      "min": 9.57,
+      "max": 23.05
+    },
+    "Single product forecast series (GET /api/forecasts/:id)": {
+      "n": 50,
+      "mean": 6.46,
+      "median": 6.25,
+      "p95": 9.14,
+      "min": 4.78,
+      "max": 10.32
+    },
+    "Record stock movement (POST /api/movements)": {
+      "n": 30,
+      "mean": 6.29,
+      "median": 6.05,
+      "p95": 12.46,
+      "min": 4.28,
+      "max": 12.82
+    },
+    "Inventory CSV report (GET /api/reports?kind=inventory)": {
+      "n": 30,
+      "mean": 7.49,
+      "median": 7.28,
+      "p95": 9.96,
+      "min": 5.57,
+      "max": 9.97
+    },
+    "Movement history CSV (GET /api/reports?kind=movements)": {
+      "n": 30,
+      "mean": 7.42,
+      "median": 7.12,
+      "p95": 9.89,
+      "min": 6.51,
+      "max": 14.16
+    },
+    "Dashboard page render (GET /)": {
+      "n": 30,
+      "mean": 37.86,
+      "median": 36.33,
+      "p95": 49.3,
+      "min": 31.5,
+      "max": 51.6
+    },
+    "Forecast page render (GET /forecasts)": {
+      "n": 30,
+      "mean": 40.79,
+      "median": 40.13,
+      "p95": 47.98,
+      "min": 33.17,
+      "max": 55.69
+    }
+  },
+  "simulation": {
+    "perProduct": [
+      {
+        "sku": "OF-001",
+        "days": 30,
+        "fixed": {
+          "stockoutDays": 2,
+          "fillRate": 96.62,
+          "avgInventory": 30.6,
+          "orders": 4
+        },
+        "ses": {
+          "stockoutDays": 0,
+          "fillRate": 100,
+          "avgInventory": 40.93,
+          "orders": 2
+        }
+      },
+      {
+        "sku": "OF-002",
+        "days": 30,
+        "fixed": {
+          "stockoutDays": 2,
+          "fillRate": 97.67,
+          "avgInventory": 18,
+          "orders": 4
+        },
+        "ses": {
+          "stockoutDays": 0,
+          "fillRate": 100,
+          "avgInventory": 27.4,
+          "orders": 2
+        }
+      },
+      {
+        "sku": "GR-005",
+        "days": 30,
+        "fixed": {
+          "stockoutDays": 3,
+          "fillRate": 96.28,
+          "avgInventory": 78.73,
+          "orders": 6
+        },
+        "ses": {
+          "stockoutDays": 0,
+          "fillRate": 100,
+          "avgInventory": 131.03,
+          "orders": 2
+        }
+      },
+      {
+        "sku": "GR-003",
+        "days": 30,
+        "fixed": {
+          "stockoutDays": 3,
+          "fillRate": 89.55,
+          "avgInventory": 83.17,
+          "orders": 3
+        },
+        "ses": {
+          "stockoutDays": 0,
+          "fillRate": 100,
+          "avgInventory": 117.57,
+          "orders": 2
+        }
+      },
+      {
+        "sku": "HC-003",
+        "days": 30,
+        "fixed": {
+          "stockoutDays": 2,
+          "fillRate": 95.87,
+          "avgInventory": 24.3,
+          "orders": 4
+        },
+        "ses": {
+          "stockoutDays": 0,
+          "fillRate": 100,
+          "avgInventory": 33.93,
+          "orders": 2
+        }
+      },
+      {
+        "sku": "EL-002",
+        "days": 30,
+        "fixed": {
+          "stockoutDays": 4,
+          "fillRate": 89.5,
+          "avgInventory": 42,
+          "orders": 3
+        },
+        "ses": {
+          "stockoutDays": 0,
+          "fillRate": 100,
+          "avgInventory": 59.4,
+          "orders": 2
+        }
+      },
+      {
+        "sku": "HC-002",
+        "days": 30,
+        "fixed": {
+          "stockoutDays": 6,
+          "fillRate": 84.39,
+          "avgInventory": 53.4,
+          "orders": 3
+        },
+        "ses": {
+          "stockoutDays": 0,
+          "fillRate": 100,
+          "avgInventory": 78.27,
+          "orders": 2
+        }
+      },
+      {
+        "sku": "HC-001",
+        "days": 30,
+        "fixed": {
+          "stockoutDays": 6,
+          "fillRate": 83.9,
+          "avgInventory": 27.87,
+          "orders": 2
+        },
+        "ses": {
+          "stockoutDays": 0,
+          "fillRate": 100,
+          "avgInventory": 41.3,
+          "orders": 2
+        }
+      },
+      {
+        "sku": "GR-004",
+        "days": 30,
+        "fixed": {
+          "stockoutDays": 6,
+          "fillRate": 81.77,
+          "avgInventory": 40.9,
+          "orders": 2
+        },
+        "ses": {
+          "stockoutDays": 0,
+          "fillRate": 100,
+          "avgInventory": 56.1,
+          "orders": 2
+        }
+      },
+      {
+        "sku": "GR-001",
+        "days": 30,
+        "fixed": {
+          "stockoutDays": 7,
+          "fillRate": 82.28,
+          "avgInventory": 56.57,
+          "orders": 2
+        },
+        "ses": {
+          "stockoutDays": 0,
+          "fillRate": 100,
+          "avgInventory": 83.4,
+          "orders": 2
+        }
+      },
+      {
+        "sku": "GR-002",
+        "days": 30,
+        "fixed": {
+          "stockoutDays": 2,
+          "fillRate": 93.33,
+          "avgInventory": 44,
+          "orders": 4
+        },
+        "ses": {
+          "stockoutDays": 0,
+          "fillRate": 100,
+          "avgInventory": 63.27,
+          "orders": 2
+        }
+      },
+      {
+        "sku": "EL-001",
+        "days": 30,
+        "fixed": {
+          "stockoutDays": 5,
+          "fillRate": 84.95,
+          "avgInventory": 26.43,
+          "orders": 2
+        },
+        "ses": {
+          "stockoutDays": 0,
+          "fillRate": 100,
+          "avgInventory": 34.83,
+          "orders": 2
+        }
+      }
+    ],
+    "fixed": {
+      "stockoutDays": 48,
+      "meanFillRate": 89.68,
+      "meanAvgInventory": 43.83,
+      "orders": 39
+    },
+    "ses": {
+      "stockoutDays": 0,
+      "meanFillRate": 100,
+      "meanAvgInventory": 63.95,
+      "orders": 24
+    }
+  }
+}
